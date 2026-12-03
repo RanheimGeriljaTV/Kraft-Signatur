@@ -6,7 +6,7 @@ Lag en digital signatur som PNG med gjennomsiktig bakgrunn. Tegn den med finger 
 - **Forhåndsvisning:** <https://ranheimgeriljatv.github.io/Kraft-Signatur/>
 - **Teknologi:** HTML, CSS og JavaScript uten byggesteg. Installerbar app (PWA).
 
-> **Status:** v1.0.0. Nettsiden henter nye versjoner innen 3 timer etter at de er pushet til `main`.
+> **Status:** v1.1.0. Nettsiden henter nye versjoner innen 3 timer etter at de er pushet til `main`.
 
 ## Personvern
 
@@ -14,9 +14,10 @@ Alt skjer i nettleseren. Bilder og signaturer sendes ikke til noen server. Lagre
 
 ## Funksjoner
 
-- **Tegn:** tykkelse, farge (svart, mørkeblå eller egen), hjelpelinje, «kun penn» (ignorerer håndflaten), angre, gjør om og fullskjerm.
+- **Tegn:** tykkelse, farge (svart, mørkeblå eller egen), hjelpelinje, «kun penn» (ignorerer håndflaten), angre og gjør om.
+- **Fullskjerm:** hele skjermen blir tegneflate. I høydeformat roteres flaten 90° automatisk, og «Roter» bytter retning. «Ferdig», tilbake-knappen eller Esc lukker.
 - **Importer bilde:** ta bilde eller velg fil, dra og slipp, eller lim inn med Ctrl+V. Bakgrunnen fjernes automatisk med styrke, kantmykhet og fjerning av småflekker, og du kan velge utsnitt, strekfarge og rotere.
-- **Eksport:** PNG (gjennomsiktig) eller JPG (hvit bakgrunn). Størrelser: Excel-celle 600 × 200, skjema/PDF 900 × 300, stor 1600 × 500, full oppløsning eller egendefinert. Luft rundt signaturen kan justeres.
+- **Eksport:** PNG (gjennomsiktig) eller JPG (hvit bakgrunn). Størrelser: flat celle 600 × 60 (standard), Excel-celle 600 × 120, høy celle 600 × 200, skjema/PDF 900 × 300, stor 1600 × 500, full oppløsning eller egendefinert. Luft rundt signaturen kan justeres.
 - **Del, last ned og kopier bilde.** Del-knappen (Quick Share, AirDrop m.fl.) krever `https://`.
 - **Mine signaturer:** lagres lokalt, med sikkerhetskopi og gjenoppretting.
 - **Installerbar og offline:** `manifest.webmanifest` og `sw.js` (nettverk først, cache som reserve).
@@ -31,12 +32,13 @@ Alt skjer i nettleseren. Bilder og signaturer sendes ikke til noen server. Lagre
 | `manifest.webmanifest` | Appinformasjon for installasjon |
 | `sw.js` | Offline-cache (nettverk først) |
 | `icon.svg` | Ikon |
+| `bjorn.webp` | Isbjørnen i toppen |
 
 Alle stier er relative, så siden virker både på GitHub Pages og under `ranheimkraft.no/signatur/`.
 
 ## Søkeord
 
-Forslag til søk siden skal vinne (brukes i tittel, overskrift, beskrivelse og «Spørsmål og svar», se `CLAUDE.md` avsnitt 2c):
+Søk siden skal vinne (brukt i tittel, overskrift, beskrivelse og «Spørsmål og svar», se `CLAUDE.md` avsnitt 2c):
 
 1. lage digital signatur
 2. signatur med gjennomsiktig bakgrunn
